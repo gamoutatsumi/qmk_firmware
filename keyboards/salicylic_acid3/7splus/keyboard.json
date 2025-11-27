@@ -9,17 +9,17 @@
         "device_version": "0.0.1"
     },
     "features": {
-        "bootmagic": true,
-        "command": true,
-        "extrakey": true,
+        "bootmagic": false,
+        "command": false,
+        "extrakey": false,
         "mousekey": false,
         "nkro": false,
-        "rgblight": true
+        "rgblight": false
     },
     "qmk": {
         "locking": {
-            "enabled": true,
-            "resync": true
+            "enabled": false,
+            "resync": false
         }
     },
     "matrix_pins": {
